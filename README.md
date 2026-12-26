@@ -1,25 +1,16 @@
-# roblox-katana-tools
---!strict
+# Luau Katana Combat Framework
 
-local CombatConfig = {}
+An open-source, modular set of Luau scripts for Roblox Studio focused on responsive 3D melee/katana PvP mechanics, custom keybind and audio settings menus, and seamless gamepad/Xbox 360 controller support.
 
-CombatConfig.Attack = {
-	LightCooldown = 0.35,
-	HeavyCooldown = 1.15,
-	ComboWindow = 0.85,
-	MaxRangeStuds = 7.5,
-}
+## Features
+- **Modular Combat Core:** Server-validated hitbox handling, attack states, and cooldown management written in clean Luau.
+- **Custom Input & Keybinds:** Rebindable keyboard controls paired with Xbox 360 controller mapping.
+- **Settings UI Module:** Ready-to-integrate audio and keybind settings menu template.
 
-CombatConfig.Gamepad = {
-	LightAttack = Enum.KeyCode.ButtonX,
-	HeavyAttack = Enum.KeyCode.ButtonY,
-	Dash = Enum.KeyCode.ButtonB,
-	Block = Enum.KeyCode.ButtonL1,
-}
+## Installation
+1. Download or clone this repository.
+2. Place the modules inside `ReplicatedStorage` and `ServerScriptService` in Roblox Studio.
+3. Require the main module from your combat initialization script.
 
-CombatConfig.Audio = {
-	DefaultMasterVolume = 0.8,
-	DefaultSfxVolume = 0.9,
-}
-
-return CombatConfig
+## License
+MIT License
