@@ -1,2 +1,25 @@
 # roblox-katana-tools
-Open-source modular Luau combat, keybind remapping, and Xbox 360 controller support utilities for Roblox Studio melee games.
+--!strict
+
+local CombatConfig = {}
+
+CombatConfig.Attack = {
+	LightCooldown = 0.35,
+	HeavyCooldown = 1.15,
+	ComboWindow = 0.85,
+	MaxRangeStuds = 7.5,
+}
+
+CombatConfig.Gamepad = {
+	LightAttack = Enum.KeyCode.ButtonX,
+	HeavyAttack = Enum.KeyCode.ButtonY,
+	Dash = Enum.KeyCode.ButtonB,
+	Block = Enum.KeyCode.ButtonL1,
+}
+
+CombatConfig.Audio = {
+	DefaultMasterVolume = 0.8,
+	DefaultSfxVolume = 0.9,
+}
+
+return CombatConfig
